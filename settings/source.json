@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "targets": [
+    {
+      "id": "spec-ops",
+      "name": "Spec Ops: The Line",
+      "relativeRoot": null,
+      "appId": 50300,
+      "expectedExtensions": [
+        ".upk",
+        ".umap",
+        ".u"
+      ],
+      "bulkExtensions": [
+        ".tfc"
+      ],
+      "expectedRevisions": [
+        {
+          "version": 740,
+          "licensee": 26,
+          "byteOrder": "LE"
+        },
+        {
+          "version": 631,
+          "licensee": 19,
+          "byteOrder": "LE"
+        },
+        {
+          "version": 737,
+          "licensee": 22,
+          "byteOrder": "LE"
+        }
+      ]
+    }
+  ]
+}

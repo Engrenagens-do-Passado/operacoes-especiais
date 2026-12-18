@@ -1,0 +1,10 @@
+{
+  "targetId": "spec-ops",
+  "steamAppId": 50300,
+  "candidatePattern": "SRGame/CookedPCConsole/(SREntry|FRONTEND-TheLine_P|FRONTEND-TheLine_Start|SP_Desert01_p|SP_Desert01_01_K|PrologueTransition)\\.upk$",
+  "expectedRevisions": [
+    { "version": 740, "licensee": 26, "byteOrder": "LE" },
+    { "version": 631, "licensee": 19, "byteOrder": "LE" },
+    { "version": 737, "licensee": 22, "byteOrder": "LE" }
+  ]
+}
